@@ -1,0 +1,54 @@
+{
+  "training_examples": 56,
+  "test_examples": 16,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "per_class": {
+    "billing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "delivery": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "returns": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "technical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "confusion_matrix_actual_by_predicted": {
+    "billing": {
+      "billing": 4,
+      "delivery": 0,
+      "returns": 0,
+      "technical": 0
+    },
+    "delivery": {
+      "billing": 0,
+      "delivery": 4,
+      "returns": 0,
+      "technical": 0
+    },
+    "returns": {
+      "billing": 0,
+      "delivery": 0,
+      "returns": 4,
+      "technical": 0
+    },
+    "technical": {
+      "billing": 0,
+      "delivery": 0,
+      "returns": 0,
+      "technical": 4
+    }
+  }
+}

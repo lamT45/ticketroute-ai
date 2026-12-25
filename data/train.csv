@@ -1,0 +1,57 @@
+label,text
+billing,I was charged twice for my subscription
+billing,My invoice has the wrong tax amount
+billing,Where can I download my monthly receipt
+billing,The payment on my credit card failed
+billing,I need to update my payment method
+billing,Why did my subscription price increase
+billing,The discount was missing from my bill
+billing,I see an unexpected charge on my statement
+billing,Please send an itemized invoice for this month
+billing,My card payment was declined at checkout
+billing,I need a receipt for the renewal charge
+billing,How do I change the billing address on my invoice
+billing,My payment failed in the app
+billing,I paid in the app but the payment was declined
+billing,The app charged my card twice
+billing,The payment screen shows a declined card
+billing,I need the invoice for the payment made in the app
+delivery,Where is my package tracking number
+delivery,My parcel has not arrived yet
+delivery,The shipment is delayed by three days
+delivery,Can I change the delivery address
+delivery,The courier says delivered but nothing arrived
+delivery,When will my order ship
+delivery,Tracking shows my package stuck in transit
+delivery,Can you check the estimated arrival date
+delivery,My shipment went to the wrong address
+delivery,The delivery driver missed my house
+delivery,Please provide an update on my parcel
+delivery,My order is still waiting to be dispatched
+returns,I want to return an item for a refund
+returns,How do I exchange this product for another size
+returns,The shoes are too small and I want to send them back
+returns,Can I get a return label for this item
+returns,What is the return window for my purchase
+returns,I received a damaged item and want a replacement
+returns,Please refund the product I returned
+returns,I need to exchange a jacket for a larger size
+returns,How do I start a product return
+returns,The item does not fit and I want my money back
+returns,Can I send back this unopened product
+returns,I want a refund because the product arrived broken
+technical,The app crashes when I open the dashboard
+technical,I cannot log into my account
+technical,The website displays an error when I sign in
+technical,The reset password link does not work
+technical,The mobile app freezes on startup
+technical,My account login keeps failing
+technical,The export button does nothing when clicked
+technical,I get a blank screen after signing in
+technical,The app will not load on my phone
+technical,Notifications stopped working in the app
+technical,The dashboard shows an error message
+technical,I cannot access my account after resetting my password
+technical,The app crashes before I can submit my payment
+technical,The payment screen freezes and I cannot click anything
+technical,The app displays a blank screen when I open settings
