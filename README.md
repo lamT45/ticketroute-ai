@@ -41,7 +41,7 @@ The local HTTP interface serves the demo and accepts JSON messages at `/predict`
 
 The dataset is small, manually authored, and contains similar vocabulary across splits. Perfect performance on 16 examples provides little evidence of real-world generalization. Scores are uncalibrated, unknown words are ignored, and the model cannot reliably handle multiple intents or unseen categories.
 
-For a production experiment, collect appropriately licensed and de-identified tickets, split by time or customer, compare against a stronger baseline, evaluate calibration and per-class errors, and add a human-review path for uncertain cases.
+For a production experiment, collect appropriately licensed and de-identified tickets, split by time or customer, compare against a stronger baseline, evaluate calibration and per-class errors, and validate the human-review policy on real cases.
 
 ## Project files
 
