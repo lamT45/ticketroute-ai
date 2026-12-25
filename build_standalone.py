@@ -5,6 +5,9 @@ from model import ROOT, load_model
 
 def main():
     page = (ROOT / "index.html").read_text(encoding="utf-8")
+    start_redirect = page.index('<script>')
+    end_redirect = page.index('</script>', start_redirect) + len('</script>')
+    page = page[:start_redirect] + page[end_redirect:]
     model = json.dumps(load_model(), ensure_ascii=True).replace("<", "\\u003c")
     inference = """
 const localModel = MODEL_PLACEHOLDER;
@@ -50,7 +53,7 @@ function localPredict(message) {
     start = page.index('  const response=await fetch(')
     end = page.index('  result.replaceChildren();', start)
     page = page[:start] + '  const data=localPredict(ticket.value);\n' + page[end:]
-    page = page.replace('<script>', '<script>\n' + inference)
+    page = page.replace('<script>\nconst examples', '<script>\n' + inference + '\nconst examples')
     (ROOT / "demo.html").write_text(page, encoding="utf-8")
     print("Created demo.html")
 
